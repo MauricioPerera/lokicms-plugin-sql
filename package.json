@@ -1,0 +1,64 @@
+{
+  "name": "lokicms-plugin-sql",
+  "version": "1.0.0",
+  "description": "Universal SQL adapter for LokiCMS with multi-database support, data federation, and vector search",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rimraf dist",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "lokicms",
+    "plugin",
+    "sql",
+    "postgresql",
+    "mysql",
+    "mariadb",
+    "sqlite",
+    "database",
+    "federation",
+    "vectors",
+    "pgvector"
+  ],
+  "author": "MauricioPerera",
+  "license": "MIT",
+  "dependencies": {
+    "pg": "^8.11.0"
+  },
+  "optionalDependencies": {
+    "mysql2": "^3.6.0",
+    "better-sqlite3": "^9.0.0"
+  },
+  "peerDependencies": {
+    "zod": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.0",
+    "@types/node": "^20.10.0",
+    "@types/pg": "^8.10.0",
+    "rimraf": "^5.0.5",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MauricioPerera/lokicms-plugin-sql.git"
+  }
+}
